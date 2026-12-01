@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name_roa">Контроль детей сзади</string>
+    <string name="camera_album_no_space">В альбоме недостаточно места. Освободите место и повторите съёмку</string>
+    <string name="camera_disturb_tip">Защита конфиденциальности</string>
+    <string name="camera_disturb_tip1">Текущий вид недоступен</string>
+    <string name="camera_error">Ошибка камеры. Съёмка недоступна. Проверьте камеру</string>
+    <string name="camera_error1">Откройте «Автомобиль → Безопасность и обслуживание → Задняя камера» и включите её</string>
+    <string name="camera_take_pic_tip">Сохранено в альбом</string>
+    <string name="camera_take_up_ar">Камера занята AR-навигацией</string>
+    <string name="camera_take_up_faceid">Камера занята регистрацией лица</string>
+    <string name="camera_title_pic">Нажмите на экран для съёмки фото</string>
+    <string name="camera_video_saved">Видео сохранено</string>
+    <string name="dialogCancel">Отмена</string>
+    <string name="dialogEnsure">Подтвердить</string>
+</resources>

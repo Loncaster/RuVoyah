@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hint_for_power_unnormal">Нестабильное питание. Экран выключится через 3 секунды</string>
+    <string name="hint_for_power_off">Время работы системы истекло. Она автоматически выключится через 3 минуты</string>
+    <string name="hint_for_lcd_temperature_higt">Экран перегрет. Он выключится через 3 секунды</string>
+    <string name="hint_for_lcd_temperature_normal">Температура экрана нормализовалась</string>
+    <string name="hint_for_main_board_temp_high">Головное устройство перегрето. Вывод звука, кнопки и сенсорное управление ограничены</string>
+    <string name="hint_for_main_board_unmute">Беззвучный режим выключен</string>
+    <string name="hint_for_main_board_temp_normal">Температура головного устройства нормализовалась. Звук восстановлен, громкость можно регулировать</string>
+    <string name="hint_for_lcd_temp_75">Экран перегрет. Регулировка подсветки недоступна</string>
+    <string name="hint_for_main_board_temp_75">Головное устройство перегрето. Регулировка громкости ограничена</string>
+    <string name="btn_name_agree">Согласен</string>
+    <string name="secure_hint_title">Предупреждение о безопасности</string>
+    <string name="secure_hint_content">Водитель, не управляйте экраном во время движения.\nМаршрут и карта носят справочный характер. Руководствуйтесь фактической дорожной обстановкой и ПДД.\nНе используйте это устройство на АЗС</string>
+</resources>

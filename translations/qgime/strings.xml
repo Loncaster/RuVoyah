@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bt_phone_ing">Голосовой ввод недоступен во время звонка</string>
+    <string name="completion">Готово</string>
+    <string name="completion_en">Ввод</string>
+    <string name="go">Перейти</string>
+    <string name="go_en">Перейти</string>
+    <string name="hand_write">Рукописный ввод</string>
+    <string name="ime_name">Клавиатура Qinggan</string>
+    <string name="ime_settings_activity_name">Настройки клавиатуры Qinggan</string>
+    <string name="next">Далее</string>
+    <string name="next_en">Далее</string>
+    <string name="search">Поиск</string>
+    <string name="search_en">Поиск</string>
+    <string name="sent">Отправить</string>
+    <string name="sent_en">Отправить</string>
+    <string name="setting">Настройки клавиатуры Qinggan</string>
+    <string name="setting_disabled">Выкл.</string>
+    <string name="setting_enabled">Вкл.</string>
+    <string name="setting_others">Другие настройки</string>
+    <string name="setting_others_summary">Синхронизация словаря</string>
+    <string name="setting_prediction_title">Подсказки ввода</string>
+    <string name="setting_sound_key_title">Звук клавиш</string>
+    <string name="setting_switch_shift_space_title">Shift + пробел</string>
+    <string name="setting_switch_title">Переключение китайского и английского</string>
+    <string name="setting_vibrate_title">Вибрация клавиш</string>
+    <string name="third_screen_ime_name">Клавиатура третьего экрана</string>
+    <string name="voice_input_in_disturb_mode">Включён режим конфиденциальности</string>
+</resources>

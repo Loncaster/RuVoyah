@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Local network-login UI only; remote login pages and certificate handling are unchanged. -->
+    <string name="action_bar_label">Вход в сеть</string>
+    <string name="action_bar_title">Вход в сеть %1$s</string>
+    <string name="action_do_not_use_network">Не использовать эту сеть</string>
+    <string name="action_use_network">Использовать сеть как есть</string>
+    <string name="app_name">Вход в сеть</string>
+    <string name="channel_description_download_progress">Уведомления о ходе загрузки файлов</string>
+    <string name="channel_description_downloads">Уведомления о завершённых и отменённых загрузках</string>
+    <string name="channel_name_download_progress">Ход загрузки</string>
+    <string name="channel_name_downloads">Загрузки</string>
+    <string name="custom_scheme_example">Например, для авторизации на странице входа может потребоваться определённое приложение</string>
+    <string name="custom_scheme_warning">Сеть, к которой вы подключаетесь, запрашивает открытие другого приложения.</string>
+    <string name="download_completed">Загрузка завершена</string>
+    <string name="downloading_paramfile">Загрузка %1$s</string>
+    <string name="error_continue_via_browser">Всё равно продолжить в браузере</string>
+    <string name="error_downloading_paramfile">Не удалось загрузить %1$s</string>
+    <string name="no_bypass_error_vpnwarning">Кроме того, обойти эту ошибку невозможно, поскольку на устройстве сейчас используется VPN.</string>
+    <string name="ok">ОК</string>
+    <string name="page_info">Информация о странице</string>
+    <string name="page_info_address">Адрес:</string>
+    <string name="ssl_error_date_invalid">У сертификата неверная дата.</string>
+    <string name="ssl_error_example">Например, страница входа может не принадлежать указанной организации.</string>
+    <string name="ssl_error_expired">Срок действия сертификата истёк.</string>
+    <string name="ssl_error_invalid">Сертификат недействителен.</string>
+    <string name="ssl_error_mismatch">Имя сайта не совпадает с именем в сертификате.</string>
+    <string name="ssl_error_not_yet_valid">Срок действия сертификата ещё не наступил.</string>
+    <string name="ssl_error_unknown">Неизвестная ошибка сертификата.</string>
+    <string name="ssl_error_untrusted">Сертификат выдан недоверенным центром сертификации.</string>
+    <string name="ssl_error_view_certificate">Посмотреть сертификат</string>
+    <string name="ssl_error_warning">Сеть, к которой вы подключаетесь, имеет проблемы с безопасностью.</string>
+    <string name="ssl_security_warning_title">Предупреждение безопасности</string>
+</resources>

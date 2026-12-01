@@ -35,7 +35,7 @@
     <string name="cannot_cancel_lane">Извините. Невозможно отменить смену полосы в процессе</string>
     <string name="close_door">Пожалуйста, закройте дверь</string>
     <string name="co_driver">Пассажир</string>
-    <string name="continue_miles_ressure">Текущего %s хватит на %s километров</string>
+    <string name="continue_miles_ressure" formatted="false">Текущего %s хватит на %s километров</string>
     <string name="control_alert">%s управляет вашим автомобилем</string>
     <string name="control_allow_alert">разрешить %s управлять вашим автомобилем</string>
     <string name="control_cancel">Отмена</string>
@@ -375,4 +375,11 @@
     <string name="wind_upped">Скорость вентилятора увеличена</string>
     <string name="xmly_subscribe_cancel">Подписка отменена</string>
     <string name="xmly_subscribe_success">Подписка оформлена</string>
+    <string name="cloud_desk_network_error">Ошибка подключения к сети</string>
+    <string name="cloud_desk_option_not_supported">Это действие недоступно для текущего контента</string>
+    <string name="driver_welcome_toogle">Приветствие водителя / удобная посадка</string>
+    <string name="second_row_all_function_close">Отключить функции 2-го ряда</string>
+    <string name="second_row_welcome_toogle">Приветствие / удобная посадка во 2-м ряду</string>
+    <string name="smart_model">Умный режим</string>
+    <string name="switch_to_comfort_cause_speed_56b">Скорость выше 60 км/ч. Включён комфортный режим</string>
 </resources>

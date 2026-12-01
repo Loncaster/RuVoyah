@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ap_name_title">Имя точки доступа</string>
+    <string name="bluetooth_ear">Bluetooth-наушники</string>
+    <string name="bluetooth_short">Bluetooth</string>
+    <string name="bt_delete">Удалить</string>
+    <string name="bt_ignore">Забыть</string>
+    <string name="bt_name_title">Имя</string>
+    <string name="connected">Подключено</string>
+    <string name="device_name_setting_title">Имя</string>
+    <string name="dialogCancel">Отмена</string>
+    <string name="dialogEnsure">Подтвердить</string>
+    <string name="dialog_btn_cancel">Отмена</string>
+    <string name="dialog_btn_ok">ОК</string>
+    <string name="edit_success">Настройка сохранена</string>
+    <string name="hint_device_edit">Изменить</string>
+    <string name="ignore">Забыть</string>
+    <string name="mobile_5g_switch">Мобильная передача данных</string>
+    <string name="qgmaterial_sky_curtain_automatic">Автоматически</string>
+    <string name="qgmaterial_sky_curtain_close">Закрыть</string>
+    <string name="qgmaterial_sky_curtain_manual">Вручную</string>
+    <string name="qgmaterial_sky_curtain_title">Затемнение панорамной крыши</string>
+    <string name="wifi_security_none">Нет</string>
+</resources>

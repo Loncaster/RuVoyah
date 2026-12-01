@@ -312,4 +312,9 @@
     <string name="workspace_cling_longpress_dismiss">ПОНЯТНО</string>
     <string name="workspace_cling_longpress_title">Обои, виджеты и настройки</string>
     <string name="workspace_scroll_format">Экран %1$d из %2$d</string>
+    <string name="account_date_formatter">EEEE, d MMM</string>
+    <string name="support_recycler_click_load_more">Нажмите, чтобы загрузить ещё</string>
+    <string name="support_recycler_load_error">Ошибка. Повторите</string>
+    <string name="support_recycler_load_more_message">Загрузка. Подождите</string>
+    <string name="support_recycler_more_not">Больше данных нет</string>
 </resources>

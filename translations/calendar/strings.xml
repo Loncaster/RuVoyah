@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Календарь</string>
+    <string name="btn_abort_select_all">Снять выделение</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_create">Добавить</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="btn_edit">Изменить</string>
+    <string name="btn_login">Войти</string>
+    <string name="btn_next">Далее</string>
+    <string name="btn_save">Готово</string>
+    <string name="btn_select_all">Выбрать всё</string>
+    <string name="btn_sure">ОК</string>
+    <string name="calling_tips">Во время Bluetooth-звонка голосовой помощник недоступен</string>
+    <string name="delete_confirm_content">Удалить выбранные элементы (%s)?</string>
+    <string name="dialogCancel">Отмена</string>
+    <string name="dialogEnsure">Подтвердить</string>
+    <string name="edit_hint">Введите тему события</string>
+    <string name="expired">Срок истёк</string>
+    <string name="first_create_tips">Событий пока нет. Нажмите внизу, чтобы добавить</string>
+    <string name="login_tips">Вы вошли как гость. Для календаря войдите в учётную запись автомобиля</string>
+    <string name="manual_create_schedule">Добавить событие вручную</string>
+    <string name="nurture">Послезавтра</string>
+    <string name="privacy_tips">Подробности события скрыты режимом конфиденциальности</string>
+    <string name="reminder_tips_data">Дата напоминания</string>
+    <string name="reminder_tips_day">День</string>
+    <string name="reminder_tips_month">Месяц</string>
+    <string name="reminder_tips_time">Время напоминания</string>
+    <string name="reminder_tips_year">Год</string>
+    <string name="time_expire_tips">Выбранное время уже прошло. Выберите время в будущем</string>
+    <string name="today">Сегодня</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="voice_create_schedule">Добавить событие голосом</string>
+    <string name="voice_create_schedule_tips">Недоступно в режиме конфиденциальности</string>
+    <string name="week_friday">Пятница</string>
+    <string name="week_monday">Понедельник</string>
+    <string name="week_saturday">Суббота</string>
+    <string name="week_sunday">Воскресенье</string>
+    <string name="week_thursday">Четверг</string>
+    <string name="week_tuesday">Вторник</string>
+    <string name="week_unknown">Неизвестно</string>
+    <string name="week_wednesday">Среда</string>
+</resources>

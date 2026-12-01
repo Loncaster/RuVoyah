@@ -1,0 +1,47 @@
+{
+  "carsettings": {
+    "only_keys_from": "carsettings",
+    "allow_prefixes": ["abc_"]
+  },
+  "activityresolver": {
+    "only_keys_from": "activityresolver",
+    "allow_prefixes": ["abc_"]
+  },
+  "captiveportal": {
+    "only_keys_from": "captiveportal",
+    "allow_prefixes": []
+  },
+  "soundpicker": {
+    "only_keys_from": "soundpicker",
+    "allow_prefixes": ["abc_"]
+  },
+  "carsignal": {
+    "only_keys_from": "carsignal",
+    "allow_prefixes": []
+  },
+  "wecarflow": {
+    "only_keys_from": "wecarflow",
+    "allow_prefixes": ["abc_", "qgmaterial_", "exo_", "mtrl_", "material_"]
+  },
+  "clouddesk": {
+    "only_keys_from": "clouddesk",
+    "allow_prefixes": [
+      "abc_", "qgmaterial_", "exo_", "media3_", "zxing_", "mtrl_", "material_",
+      "character_counter_", "clear_text_", "error_icon_", "exposed_dropdown_menu_",
+      "icon_content_description", "item_view_role_description", "password_toggle_",
+      "bottomsheet_action_", "search_menu_"
+    ]
+  },
+  "navigation": {
+    "only_keys_from": "navigation",
+    "allow_prefixes": ["abc_", "qgmaterial_", "support_recycler_"]
+  },
+  "ivoka": {
+    "only_keys_from": "ivoka",
+    "allow_prefixes": ["abc_", "qgmaterial_", "support_recycler_"]
+  },
+  "ivoka1": {
+    "only_keys_from": "ivoka",
+    "allow_prefixes": ["abc_", "qgmaterial_", "support_recycler_"]
+  }
+}

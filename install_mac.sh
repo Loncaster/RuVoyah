@@ -5,15 +5,19 @@ set -euo pipefail
 export LANG=ru_RU.UTF-8
 cd "$(dirname "$0")"
 
-packages=(
-    "ru.voyah.overlay.vehiclesetting"
-    "ru.voyah.overlay.vehicle"
-    "ru.voyah.overlay.setting"
-    "ru.voyah.overlay.launcher"
-    "ru.voyah.overlay.dvr"
-    "ru.voyah.overlay.bluetoothphone"
-    "ru.voyah.overlay.hiboard"
-)
+if [ ! -f "overlay-packages.txt" ]; then
+    echo "Не найден список пакетов overlay-packages.txt!"
+    exit 1
+fi
+packages=()
+while IFS= read -r package || [ -n "$package" ]; do
+    package=${package%$'\r'}
+    if [ -n "$package" ]; then packages+=("$package"); fi
+done < overlay-packages.txt
+if [ "${#packages[@]}" -eq 0 ]; then
+    echo "Список overlays пуст!"
+    exit 1
+fi
 target_dir="/system/product/overlay"
 
 pause_for_exit() {

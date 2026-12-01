@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bluetooth_connect">Bluetooth подключён</string>
+    <string name="bluetooth_disconnect">Bluetooth не подключён</string>
+    <string name="bt_music_no_connect">Bluetooth-аудио не подключено</string>
+    <string name="bt_unconnected">Для звонков подключите Bluetooth</string>
+    <string name="cloud_desk_network_error">Ошибка подключения к сети</string>
+    <string name="cloud_desk_option_not_supported">Это действие недоступно для текущего контента</string>
+    <string name="contacts_empty">Недавних вызовов нет</string>
+    <string name="contacts_title">Журнал вызовов</string>
+    <string name="dab_radio_unable">Радиостанция недоступна</string>
+    <string name="dialogCancel">Отмена</string>
+    <string name="dialogEnsure">Подтвердить</string>
+    <string name="help_text">Помощь</string>
+    <string name="kw_account_first_login">Сначала войдите в учётную запись</string>
+    <string name="kw_collected_cancel">Удалено из избранного</string>
+    <string name="kw_collected_success">Добавлено в избранное</string>
+    <string name="loading_text">Загрузка…</string>
+    <string name="music_loading">Загрузка музыки…</string>
+    <string name="no_song">Нет композиций</string>
+    <string name="open_media_app">Откройте медиаприложение</string>
+    <string name="open_phone_app">Включите музыку на телефоне</string>
+    <string name="radio_loading">Загрузка…</string>
+    <string name="radio_scan_empty">Нет доступных станций</string>
+    <string name="radio_scanning">Поиск радиостанций…</string>
+    <string name="title_music">Музыка</string>
+    <string name="title_radio">Радио</string>
+    <string name="unknow_music_name">Неизвестная композиция</string>
+    <string name="unknow_program_name">Неизвестно</string>
+    <string name="unknow_radio">Неизвестная станция</string>
+    <string name="unknow_radio_name">Неизвестно</string>
+    <string name="unknow_singer_name">Неизвестный исполнитель</string>
+    <string name="unknown">Неизвестно</string>
+    <string name="uranus_bluetooth_a2dp_disaple_tip">Разрешите передачу мультимедиа в настройках Bluetooth телефона</string>
+    <string name="usb1_disconnect">USB не подключён</string>
+    <string name="usb2_disconnect">USB не подключён</string>
+    <string name="xmly_subscribe_cancel">Подписка отменена</string>
+    <string name="xmly_subscribe_success">Подписка оформлена</string>
+    <string name="yesterday">Вчера</string>
+</resources>

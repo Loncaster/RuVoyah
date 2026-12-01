@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_level_below_20_cannot_be_turned_on">Недостаточно заряда для режима «Сторож»</string>
+    <string name="cancel">Отмена</string>
+    <string name="check">Посмотреть</string>
+    <string name="function_disable">Режим «Сторож» выключен. При приближении людей или повреждении автомобиля запись видео и сигнал тревоги больше не включаются.</string>
+    <string name="function_enable">Режим увеличивает расход энергии. При заряде ниже 15% или выходе из P режим «Сторож» автоматически выключится.</string>
+    <string name="function_exit">Режим «Сторож» выключен. Записано видео: %1$d, из них с высоким риском: %2$d</string>
+    <string name="function_exit2">Режим «Сторож» выключен: автомобиль не в P</string>
+    <string name="ignore">Игнорировать</string>
+    <string name="insufficient_battery_function_disable">Режим «Сторож» выключен: низкий заряд</string>
+    <string name="sensitive_area_switch_off">Парковка может находиться в зоне с ограничением съёмки. Режим «Сторож» недоступен</string>
+    <string name="sure">ОК</string>
+</resources>

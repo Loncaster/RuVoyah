@@ -590,4 +590,30 @@
     <string name="xmly_subscribe_cancel">Подписка отменена</string>
     <string name="xmly_subscribe_success">Подписка оформлена</string>
     <string name="yesterday">Вчера</string>
+    <string name="app_cloud">Облачное пространство</string>
+    <string name="app_wangyicloud">NetEase Music</string>
+    <string name="car_link">Подключение телефона</string>
+    <string name="card_cloud_desk_option_not_supported">Это действие недоступно для текущего контента</string>
+    <string name="cloud_desk_network_error">Ошибка подключения к сети</string>
+    <string name="cloud_desk_option_not_supported">Это действие недоступно для текущего контента</string>
+    <string name="hm_name_cloud_desk">Облачное пространство</string>
+    <plurals name="delete_district_pop_title">
+        <item quantity="one">Удалить %d город?</item>
+        <item quantity="few">Удалить %d города?</item>
+        <item quantity="many">Удалить %d городов?</item>
+        <item quantity="other">Удалить %d города?</item>
+    </plurals>
+    <string name="account_date_formatter">EEEE, d MMM</string>
+    <string-array name="wind_direction">
+        <item>Слабый ветер</item>
+        <item>Северо-восточный</item>
+        <item>Восточный</item>
+        <item>Юго-восточный</item>
+        <item>Южный</item>
+        <item>Юго-западный</item>
+        <item>Западный</item>
+        <item>Северо-западный</item>
+        <item>Северный</item>
+        <item>Переменный</item>
+    </string-array>
 </resources>

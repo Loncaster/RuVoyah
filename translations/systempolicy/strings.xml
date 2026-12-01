@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_pile_cannot_found">Не найдена зарядная станция учётной записи %s</string>
+    <string name="auth_fail_hint">Не удалось авторизоваться на зарядной станции</string>
+    <string name="auth_suc_hint">Авторизация на привязанной станции успешна. Начинается зарядка</string>
+    <string name="btn_txt">Понятно</string>
+    <string name="dialogCancel">Отмена</string>
+    <string name="dialogEnsure">Подтвердить</string>
+    <string name="guest_hint">Авторизация на зарядной станции недоступна гостю</string>
+    <string name="hint_belt">Водитель и пассажир не пристёгнуты</string>
+    <string name="hint_belt_driver">Водитель не пристёгнут</string>
+    <string name="hint_belt_passenger">Пассажир не пристёгнут</string>
+    <string name="hint_door">Закройте двери</string>
+    <string name="hint_fuel">Мало топлива. Заправьтесь</string>
+    <string name="hint_hot">Перегрев двигателя. Остановитесь</string>
+    <string name="hint_light">Выключите освещение</string>
+    <string name="hint_maintenance">Не забывайте о техническом обслуживании</string>
+    <string name="hint_power">Выключите питание</string>
+    <string name="hint_slip">Осторожно: возможен гололёд</string>
+    <string name="lcd_temp_high_warning">Экран перегрет. Регулировка подсветки недоступна</string>
+    <string name="mode_change_msg">Автоматический режим выключен. Включён %s</string>
+    <string name="mode_day">дневной режим</string>
+    <string name="mode_night">ночной режим</string>
+    <string name="station_all_not_found">Привязанные станции не найдены. Проверьте расстояние до них</string>
+    <string name="station_booking">Включена зарядка по расписанию. Переключитесь на немедленную зарядку</string>
+    <string name="station_cant_connect">Не удалось подключиться к станции. Проверьте её Bluetooth</string>
+    <string name="station_not_found">Привязанная станция %s не найдена. Проверьте расстояние до неё</string>
+</resources>

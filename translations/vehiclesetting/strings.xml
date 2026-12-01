@@ -396,7 +396,7 @@
     <string name="ppc_title_front_wipers">Передние дворники</string>
     <string name="ppc_title_front_wipers_sensitivity">Чувствительность дворников</string>
     <string name="ppc_title_front_wipers_sensitivity1">Скорость дворников</string>
-    <string name="pre_heating">Предварит. подогрев</string>
+    <string name="pre_heating">Прогрев батареи</string>
     <string name="preference_title">Вождение</string>
     <string name="progress">Прогресс:</string>
     <string name="qgmaterial_sky_curtain_automatic">Автоматически</string>
@@ -482,9 +482,9 @@
     <string name="safty_monitoring_title">Мониторинг безопасности</string>
     <string name="safty_monitoring_title_1">Безопасность водителя</string>
     <string name="safty_pedestrian_reminder">Внешнее предупреждение</string>
-    <string name="safty_pedestrian_reminder_sentinel_mode">Режим "Страж"</string>
-    <string name="safty_pedestrian_reminder_sentinel_mode_content">Режим "Страж" действует один раз. Его включение увеличивает расход энергии. Функция автоматически отключается, когда заряд батареи падает ниже 15%.</string>
-    <string name="safty_pedestrian_reminder_sentinel_mode_tips">1. Режим "Страж" включается на один раз и требует повторной активации. После успешного включения автомобиль будет следить за окружением после блокировки. При обнаружении угрозы начнется запись и будет выдано предупреждение. В случае риска столкновения/кражи вы получите уведомление в приложении или по SMS, а видео будет загружено в облако.\n\n2. Включение этого режима потребляет дополнительную энергию. Он может быть активирован при заряде выше 20% и автоматически отключается при заряде ниже 15%.\n\n3. Для экономии энергии и продления срока службы компонентов не рекомендуется надолго оставлять этот режим включенным в безопасном месте.\n\n4. Используя этот режим, соблюдайте законы о защите частной жизни и национальной безопасности.</string>
+    <string name="safty_pedestrian_reminder_sentinel_mode">Режим «Сторож»</string>
+    <string name="safty_pedestrian_reminder_sentinel_mode_content">Режим «Сторож» действует один раз. Его включение увеличивает расход энергии. Функция автоматически отключается, когда заряд батареи падает ниже 15%.</string>
+    <string name="safty_pedestrian_reminder_sentinel_mode_tips" formatted="false">1. Режим «Сторож» включается на один раз и требует повторной активации. После успешного включения автомобиль будет следить за окружением после блокировки. При обнаружении угрозы начнется запись и будет выдано предупреждение. В случае риска столкновения/кражи вы получите уведомление в приложении или по SMS, а видео будет загружено в облако.\n\n2. Включение этого режима потребляет дополнительную энергию. Он может быть активирован при заряде выше 20% и автоматически отключается при заряде ниже 15%.\n\n3. Для экономии энергии и продления срока службы компонентов не рекомендуется надолго оставлять этот режим включенным в безопасном месте.\n\n4. Используя этот режим, соблюдайте законы о защите частной жизни и национальной безопасности.</string>
     <string name="safty_pedestrian_reminder_sentinel_mode_tips_title">Важные моменты</string>
     <string name="safty_pedestrian_reminder_tip">При движении на низкой скорости автомобиль будет издавать имитирующий звук для предупреждения пешеходов и других участников движения.</string>
     <string name="safty_rear_monitoring">Контроль задних сидений</string>
@@ -774,4 +774,8 @@
     <string name="voice_tts_adaptive_ok">Ок</string>
     <string name="wetlandassistance_system">Режим "Мокрая дорога"</string>
     <string name="wetlandassistance_system_tips">При включении регулирует интенсивность рекуперации энергии для улучшения устойчивости на скользкой дороге.</string>
+    <string name="charge_soc_tip">Автомобиль давно не заряжался полностью. Для сохранения исправности и безопасности батареи установите лимит заряда 100%. Рекомендуется как можно скорее полностью зарядить автомобиль.</string>
+    <string name="charge_soc_tip_title">Полностью зарядите автомобиль</string>
+    <string name="charging_limit_to_max">Лимит заряда установлен на 100%</string>
+    <string name="vehicle_drive_assistance_drive_not_need_sure_hint">Не требует подтверждения смены полосы подрулевым переключателем.</string>
 </resources>

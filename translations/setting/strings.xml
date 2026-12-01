@@ -951,7 +951,7 @@
     <string name="record_voice">Мой голос</string>
     <string name="record_your_voice">Запишите свой голос владельца.</string>
     <string name="recovery">Сброс</string>
-    <string name="rel_loc_description">"%s\@show(text=[%s],loc=[%d,%d],mode=[%s])"</string>
+    <string name="rel_loc_description" formatted="false">"%s\@show(text=[%s],loc=[%d,%d],mode=[%s])"</string>
     <string name="remaining_upgrade_time">Осталось ~%1$s мин (Всего ~%2$s мин)</string>
     <string name="remind">Напоминание</string>
     <string name="reminder_remind_desc">Напоминание о защите на улице в зависимости от погоды.</string>
@@ -1202,7 +1202,7 @@
     <string name="time_unit">Час</string>
     <string name="time_zone_24hour_pattern">24-часовой</string>
     <string name="time_zone_auto">Автонастройки</string>
-    <string name="time_zone_current">Текущее время %s, %s</string>
+    <string name="time_zone_current" formatted="false">Текущее время %s, %s</string>
     <string name="time_zone_date">Дата</string>
     <string name="time_zone_manual">Ручные настройки</string>
     <string name="time_zone_set_date">Установите дату</string>
@@ -1526,7 +1526,7 @@
     <string name="vehicle_seat_set">Уст.</string>
     <string name="vehicle_seat_unset">Сброс</string>
     <string name="vehicle_set_avm_trig_by_turnning">Вкл. панорамного вида по поворотнику</string>
-    <string name="vehicle_soc_hint_content">Когда заряд выше уст. значения, система использует батарею. Когда ниже, часть энергии идет на генерацию. Значение по умолч. 30%. Установка выше 50% для дальних поездок улучшит динамику. При низком заряде и наличии внешнего источника рекомендуется использовать значение по умолч.</string>
+    <string name="vehicle_soc_hint_content" formatted="false">Когда заряд выше уст. значения, система использует батарею. Когда ниже, часть энергии идет на генерацию. Значение по умолч. 30%. Установка выше 50% для дальних поездок улучшит динамику. При низком заряде и наличии внешнего источника рекомендуется использовать значение по умолч.</string>
     <string name="vehicle_soc_stringFormat">%d%%</string>
     <string name="vehicle_speed_label">Пакет скорости:</string>
     <string name="vehicle_steering_wheel_label">Угол поворота руля:</string>
@@ -1768,4 +1768,322 @@
     <string name="zidongxingchedeng">Автосвет (дождь)</string>
     <string name="zidongxuanze">Автовыбор</string>
     <string name="zishiyingchedaodaoxiang">Адаптивное ведение по полосе</string>
+    <string name="gear_shift_tone">Звук переключения передач</string>
+    <string name="screen_saver">Автоотключение и заставка экрана пассажира</string>
+    <string name="screen_saver_auto">Автоотключение экрана</string>
+    <string name="screen_saver_auto_3">3 мин.</string>
+    <string name="screen_saver_auto_5">5 мин.</string>
+    <string name="screen_saver_auto_50">50 сек.</string>
+    <string name="screen_saver_auto_never">Никогда</string>
+    <string name="screen_saver_des">Выбранная заставка появится после автоматического отключения экрана пассажира</string>
+    <string name="screen_saver_mode_1">Волны</string>
+    <string name="screen_saver_mode_2">Леса</string>
+    <string name="screen_saver_mode_3">Горы</string>
+    <string name="screen_saver_mode_name">Системная заставка</string>
+    <string name="screen_saver_name">Заставка</string>
+    <string name="storage_clean_btn_text">Очистить</string>
+    <string name="storage_clean_dialog_text">Очистка данных медиаприложений закроет их и удалит данные учётных записей и другие данные приложений</string>
+    <string name="storage_clean_dialog_text_ok">Подтвердить очистку</string>
+    <string name="storage_clean_hint_text">Очистить системный кэш и данные медиаприложений</string>
+    <string name="storage_clean_title_text">Очистка данных</string>
+    <string name="storage_clean_toast_text">Данные очищены</string>
+    <string name="storage_remaining">Свободно: %d%%</string>
+    <string-array name="animator_duration_scale_entries">
+        <item>Без анимации</item>
+        <item>Масштаб анимации 0.5x</item>
+        <item>Масштаб анимации 1x</item>
+        <item>Масштаб анимации 1.5x</item>
+        <item>Масштаб анимации 2x</item>
+        <item>Масштаб анимации 5x</item>
+        <item>Масштаб анимации 10x</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Без анимации</item>
+        <item>Масштаб анимации 0.5x</item>
+        <item>Масштаб анимации 1x</item>
+        <item>Масштаб анимации 1.5x</item>
+        <item>Масштаб анимации 2x</item>
+        <item>Масштаб анимации 5x</item>
+        <item>Масштаб анимации 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Без анимации</item>
+        <item>Масштаб анимации 0.5x</item>
+        <item>Масштаб анимации 1x</item>
+        <item>Масштаб анимации 1.5x</item>
+        <item>Масштаб анимации 2x</item>
+        <item>Масштаб анимации 5x</item>
+        <item>Масштаб анимации 10x</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Стандартный предел</item>
+        <item>Без фоновых процессов</item>
+        <item>Не более 1 процесса</item>
+        <item>Не более 2 процессов</item>
+        <item>Не более 3 процессов</item>
+        <item>Не более 4 процессов</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_bits_per_sample_summaries">
+        <item>Выбор системы (по умолчанию)</item>
+        <item>16 бит/сэмпл</item>
+        <item>24 бит/сэмпл</item>
+        <item>32 бит/сэмпл</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_bits_per_sample_titles">
+        <item>Выбор системы (по умолчанию)</item>
+        <item>16 бит/сэмпл</item>
+        <item>24 бит/сэмпл</item>
+        <item>32 бит/сэмпл</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_channel_mode_summaries">
+        <item>Выбор системы (по умолчанию)</item>
+        <item>Моно</item>
+        <item>Стерео</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_channel_mode_titles">
+        <item>Выбор системы (по умолчанию)</item>
+        <item>Моно</item>
+        <item>Стерео</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_ldac_playback_quality_summaries">
+        <item>Приоритет качества звука</item>
+        <item>Баланс звука и соединения</item>
+        <item>Приоритет соединения</item>
+        <item>Адаптивный битрейт</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_ldac_playback_quality_titles">
+        <item>Качество звука (990/909 кбит/с)</item>
+        <item>Баланс (660/606 кбит/с)</item>
+        <item>Надёжность соединения (330/303 кбит/с)</item>
+        <item>Адаптивный битрейт</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_sample_rate_summaries">
+        <item>Выбор системы (по умолчанию)</item>
+        <item>44.1 кГц</item>
+        <item>48.0 кГц</item>
+        <item>88.2 кГц</item>
+        <item>96.0 кГц</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_sample_rate_titles">
+        <item>Выбор системы (по умолчанию)</item>
+        <item>44.1 кГц</item>
+        <item>48.0 кГц</item>
+        <item>88.2 кГц</item>
+        <item>96.0 кГц</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_summaries">
+        <item>Выбор системы (по умолчанию)</item>
+        <item>SBC</item>
+        <item>AAC</item>
+        <item>Qualcomm® aptX™</item>
+        <item>Qualcomm® aptX™ HD</item>
+        <item>LDAC</item>
+        <item>Включить дополнительные кодеки</item>
+        <item>Выключить дополнительные кодеки</item>
+    </string-array>
+    <string-array name="bluetooth_a2dp_codec_titles">
+        <item>Выбор системы (по умолчанию)</item>
+        <item>SBC</item>
+        <item>AAC</item>
+        <item>Qualcomm® aptX™</item>
+        <item>Qualcomm® aptX™ HD</item>
+        <item>LDAC</item>
+        <item>Включить дополнительные кодеки</item>
+        <item>Выключить дополнительные кодеки</item>
+    </string-array>
+    <string-array name="bluetooth_avrcp_versions">
+        <item>AVRCP 1.4 (по умолчанию)</item>
+        <item>AVRCP 1.3</item>
+        <item>AVRCP 1.5</item>
+        <item>AVRCP 1.6</item>
+    </string-array>
+    <string-array name="bottom_tabs">
+        <item>Основное</item>
+        <item>Синтез речи</item>
+        <item>Навигация</item>
+        <item>Медиа</item>
+        <item>Сообщения WeChat</item>
+        <item>Автомобиль</item>
+        <item>Покупки</item>
+        <item>Изображения</item>
+        <item>Видео</item>
+        <item>Настройки</item>
+        <item>Umetrip</item>
+    </string-array>
+    <string-array name="debug_hw_overdraw_entries">
+        <item>Выкл.</item>
+        <item>Показывать избыточную отрисовку</item>
+        <item>Режим для нарушенного восприятия зелёного</item>
+    </string-array>
+    <string-array name="debug_hw_renderer_entries">
+        <item>OpenGL (по умолчанию)</item>
+        <item>OpenGL (Skia)</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Нет</item>
+        <item>Logcat</item>
+        <item>Systrace (графика)</item>
+        <item>Стек вызовов glGetError</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Не проверять HDCP</item>
+        <item>Проверять HDCP только для DRM</item>
+        <item>Всегда проверять HDCP</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Никогда</item>
+        <item>Только для DRM</item>
+        <item>Всегда</item>
+    </string-array>
+    <string-array name="instrument_setting_personal_menu_x37">
+        <item>Обороты двигателя</item>
+        <item>Бортовой компьютер</item>
+        <item>ACC</item>
+        <item>Навигация</item>
+        <item>Наружная температура</item>
+    </string-array>
+    <string-array name="instrument_setting_personal_menu_x37_no_acc">
+        <item>Обороты двигателя</item>
+        <item>Бортовой компьютер</item>
+        <item>Навигация</item>
+        <item>Наружная температура</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Нет</item>
+        <item>480p</item>
+        <item>480p (защищённый)</item>
+        <item>720p</item>
+        <item>720p (защищённый)</item>
+        <item>1080p</item>
+        <item>1080p (защищённый)</item>
+        <item>4K</item>
+        <item>4K (защищённый)</item>
+        <item>4K (улучшенное качество)</item>
+        <item>4K (улучшенное качество, защищённый)</item>
+        <item>720p, 1080p (два экрана)</item>
+    </string-array>
+    <string-array name="select_logd_size_lowram_titles">
+        <item>Выкл.</item>
+        <item>64K</item>
+        <item>256K</item>
+        <item>1M</item>
+    </string-array>
+    <string-array name="select_logd_size_summaries">
+        <item>Выкл.</item>
+        <item>64K на буфер журнала</item>
+        <item>256K на буфер журнала</item>
+        <item>1M на буфер журнала</item>
+        <item>4M на буфер журнала</item>
+        <item>16M на буфер журнала</item>
+    </string-array>
+    <string-array name="select_logd_size_titles">
+        <item>Выкл.</item>
+        <item>64K</item>
+        <item>256K</item>
+        <item>1M</item>
+        <item>4M</item>
+        <item>16M</item>
+    </string-array>
+    <string-array name="select_logpersist_summaries">
+        <item>Выкл.</item>
+        <item>Все буферы журналов</item>
+        <item>Все, кроме журнала радиомодуля</item>
+        <item>Только журнал ядра</item>
+    </string-array>
+    <string-array name="select_logpersist_titles">
+        <item>Выкл.</item>
+        <item>Все</item>
+        <item>Кроме радиомодуля</item>
+        <item>Только ядро</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Выкл.</item>
+        <item>Заливать непрямоугольную область синим</item>
+        <item>Выделять тестовые команды отрисовки зелёным</item>
+    </string-array>
+    <string-array name="sound_leve">
+        <item>Низкий</item>
+        <item>Средний</item>
+        <item>Высокий</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Выкл.</item>
+        <item>Столбчатый график на экране</item>
+        <item>В adb shell dumpsys gfxinfo</item>
+    </string-array>
+    <string-array name="usb_configuration_titles">
+        <item>Зарядка</item>
+        <item>MTP (передача медиа)</item>
+        <item>PTP (передача изображений)</item>
+        <item>RNDIS (USB Ethernet)</item>
+        <item>Источник звука</item>
+        <item>MIDI</item>
+    </string-array>
+    <string-array name="weeks">
+        <item>Воскресенье</item>
+        <item>Понедельник</item>
+        <item>Вторник</item>
+        <item>Среда</item>
+        <item>Четверг</item>
+        <item>Пятница</item>
+        <item>Суббота</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Поиск…</item>
+        <item>Подключение…</item>
+        <item>Проверка подлинности…</item>
+        <item>Получение IP-адреса…</item>
+        <item>Подключено</item>
+        <item>Приостановлено</item>
+        <item>Отключение…</item>
+        <item>Отключено</item>
+        <item>Ошибка</item>
+        <item>Отключено</item>
+        <item>Временно отключено: плохая связь</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Поиск…</item>
+        <item>Подключение к %1$s…</item>
+        <item>Проверка подлинности в %1$s…</item>
+        <item>Получение IP-адреса от %1$s…</item>
+        <item>Подключено к %1$s</item>
+        <item>Приостановлено</item>
+        <item>Отключение от %1$s…</item>
+        <item>Отключено</item>
+        <item>Ошибка</item>
+        <item>Отключено</item>
+        <item>Временно отключено: плохая связь</item>
+    </string-array>
+    <string-array name="timezone_city">
+        <item>К западу от линии перемены дат</item>
+        <item>Самоа, остров Ниуэ</item>
+        <item>Гавайи</item>
+        <item>Аляска</item>
+        <item>Тихоокеанское время: Лос-Анджелес, Сан-Франциско, Сиэтл, Лас-Вегас, Ванкувер</item>
+        <item>Горное время: Аризона, Финикс, Солт-Лейк-Сити, Денвер, Эдмонтон, Масатлан</item>
+        <item>Центральное время: Чикаго, Хьюстон, Новый Орлеан, Мемфис, Канада, Мехико, Монтеррей</item>
+        <item>Восточное время: Нью-Йорк, Торонто; Колумбия, Эквадор, Перу, Куба, Сантьяго</item>
+        <item>Венесуэла, Боливия, Парагвай, Чили</item>
+        <item>Бразилиа, Сантьяго, Сальвадор, Уругвай, Аргентина, Суринам</item>
+        <item>Южная Георгия, Фернанду-ди-Норонья</item>
+        <item>Кабо-Верде, Азорские острова</item>
+        <item>UTC, GMT: Лиссабон, Торсхавн, Лондон, Дублин, Эдинбург</item>
+        <item>Центральная Европа, Западная и Центральная Африка: Берлин, Париж, Амстердам, Рим, Мадрид, Прага, Белград, Брюссель; Ирландия, Тунис, Габон, Марокко</item>
+        <item>Восточная Европа, Центральная Африка, Турция, Израиль, ЮАР, Стамбул, Каир, Афины, Дамаск</item>
+        <item>Восточная Африка, Москва, Санкт-Петербург, Багдад, Кувейт</item>
+        <item>Иран: Тегеран, Мешхед</item>
+        <item>ОАЭ: Абу-Даби, Дубай; Грузия: Тбилиси; Маврикий: Порт-Луи</item>
+        <item>Пакистан, Туркменистан, Мальдивы, Узбекистан, Армения, Таджикистан</item>
+        <item>Индия: Мумбаи, Нью-Дели, Бангалор, Калькутта</item>
+        <item>Новосибирск, Кыргызстан, Бангладеш, Бутан</item>
+        <item>Таиланд: Бангкок; Вьетнам: Ханой; Индонезия: Джакарта</item>
+        <item>Малайзия, Филиппины, Сингапур; Китай: Пекин, Гонконг, Макао</item>
+        <item>Япония: Токио, Саппоро, Осака; Южная Корея: Сеул; Восточный Тимор</item>
+        <item>Австралия: Канберра, Мельбурн, Сидней; Владивосток, Гуам, Папуа — Новая Гвинея</item>
+        <item>Соломоновы острова, Сахалин</item>
+        <item>Новая Зеландия: Окленд, Веллингтон; Фиджи, Науру</item>
+    </string-array>
+    <string name="abc_menu_delete_shortcut_label">Удалить</string>
 </resources>

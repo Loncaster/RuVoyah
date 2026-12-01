@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- English stock defaults are allowed for this engineering application. -->
+    <string name="development_settings_title">Для разработчиков</string>
+    <string name="crypt_keeper_setup_description" formatted="false">Шифрование устройства. Выполнено: ^1%. Подождите</string>
+</resources>

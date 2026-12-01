@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QingPlay</string>
+    <string name="second">с</string>
+    <string name="load_image_fail">Не удалось загрузить изображение</string>
+    <string name="parse_image_fail">Не удалось обработать изображение</string>
+    <string name="toast_musicplay_fail">Ошибка воспроизведения музыки</string>
+    <string name="toast_videoplay_fail">Ошибка воспроизведения видео</string>
+    <string name="video_loading">Загрузка…</string>
+    <string name="video_speed_unit_second">с</string>
+    <string name="buffering">Загрузка…</string>
+    <string name="mp_unknown_artist">Неизвестный исполнитель</string>
+    <string name="mp_unknown_album">Неизвестный альбом</string>
+    <string name="mp_cant_find_lyrics">Текст песни не найден</string>
+    <string name="mp_lyrics_tips">*** Текст получен из интернета и приведён для справки ***</string>
+    <string name="close">Закрыть</string>
+    <string name="md_warning_title">Предупреждение</string>
+    <string name="md_warning_message">Просмотр этого видео расходует мобильный трафик автомобиля</string>
+    <string name="md_warning_accept">Принять</string>
+    <string name="md_warning_cancel">Отмена</string>
+    <string name="switch_tips">Включение связи с автомобилем автоматически остановит HUAWEI HiCar. Включить?</string>
+    <string name="video_focus_accept">Принять</string>
+    <string name="video_focus_cancel">Отмена</string>
+    <string name="hint_drag_for_screen">1. Подключите телефон и головное устройство к одной локальной сети. Можно включить точку доступа на любом из них</string>
+    <string name="hint_drag_for_screen_1">2. При просмотре видео на телефоне включите DLNA и выберите «%1$s»</string>
+    <string name="hint_drag_for_screen_h97a">Подключите телефон и головное устройство к одной локальной сети. Можно включить точку доступа на любом из них</string>
+    <string name="hint_drag_for_screen_1_h97a">При просмотре видео на телефоне включите DLNA и выберите «%1$s»</string>
+    <string name="hint_drag_for_screen_2">3. Имя устройства: %1$s</string>
+    <string name="car_state_close">Для безопасности видео выключится через 3 секунды</string>
+    <string name="video_load_fail">Не удалось загрузить видео. Выполнен выход</string>
+    <string name="hint_drag_for_screen_title_h97a">Беспроводная трансляция (DLNA)</string>
+</resources>
