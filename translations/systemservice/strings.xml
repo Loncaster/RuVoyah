@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="city">Определить город</string>
+    <string name="binder">Запуск приложения</string>
+    <string name="multidp_no_swap">Сначала запустите приложение, поддерживающее перенос между экранами</string>
+    <string name="multidp_no_switch_app">На этом экране нет приложений с поддержкой переноса</string>
+    <string name="multidp_screen_no_switch">На этом экране нет приложений с поддержкой переноса</string>
+    <string name="multidp_app_no_switch">Приложения на этом экране не поддерживают перенос</string>
+    <string name="multidp_in_call">Перенос приложения недоступен во время звонка</string>
+    <string name="multidp_no_support_switch">Перенос между экранами не поддерживается</string>
+    <string name="multidp_app_name_map">Карты</string>
+    <string name="multidp_app_name_music">Музыка</string>
+    <string name="multidp_app_name_radio">Радио</string>
+    <string name="multidp_app_name_bluetoothphone">Телефон</string>
+    <string name="multidp_app_name_vehicle">Автомобиль</string>
+    <string name="multidp_app_name_camera">Камеры</string>
+    <string name="multidp_app_name_setting">Настройки</string>
+    <string name="multidp_app_name_login">Личный кабинет</string>
+    <string name="multidp_app_name_order_center">Заказы</string>
+    <string name="multidp_app_name_hicar">HUAWEI HiCar</string>
+    <string name="multidp_app_name_thunder">Караоке</string>
+    <string name="multidp_app_name_roa">Контроль детей сзади</string>
+    <string name="multidp_app_name_gallery">Галерея</string>
+    <string name="multidp_app_name_video">Видео</string>
+    <string name="multidp_app_name_quickapp">Мини-приложения</string>
+    <string name="multidp_app_name_calendar">Календарь</string>
+    <string name="multidp_app_name_hotel">Отели</string>
+    <string name="multidp_app_name_airtrip">Авиапутешествия</string>
+    <string name="multidp_app_name_flutter_trainticket">Ж/д билеты</string>
+    <string name="multidp_app_name_takeaway">Доставка еды</string>
+    <string name="multidp_app_name_flutterwashcar">Автомойка</string>
+    <string name="multidp_app_name_flutter_parking">Парковка</string>
+    <string name="multidp_app_name_flutter_violation">Штрафы</string>
+    <string name="multidp_app_name_childspace">Детский раздел</string>
+    <string name="multidp_app_name_motormaster">Руководство FREE</string>
+    <string name="multidp_app_name_ehandbook">Руководство пользователя</string>
+    <string name="multidp_app_prime_desk">Рабочий стол водителя</string>
+    <string name="multidp_app_second_desk">Рабочий стол пассажира</string>
+    <string name="multidp_app_current_prime_app">Приложение на экране водителя</string>
+    <string name="multidp_app_name_current_second_app">Приложение на экране пассажира</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- UI labels only; system-property names, component names and process identifiers stay stock. -->
+    <string name="app_name">Выбор приложения</string>
+    <string name="abc_action_menu_overflow_description">Другие действия</string>
+    <string name="abc_activitychooserview_choose_application">Выберите приложение</string>
+    <string name="abc_capital_off">ВЫКЛ.</string>
+    <string name="abc_capital_on">ВКЛ.</string>
+    <string name="car_ui_alert_dialog_default_button">Закрыть</string>
+    <string name="car_ui_dialog_preference_negative">Отмена</string>
+    <string name="car_ui_dialog_preference_positive">ОК</string>
+    <string name="car_ui_preference_switch_off">Выкл.</string>
+    <string name="car_ui_preference_switch_on">Вкл.</string>
+    <string name="car_ui_restricted_while_driving">Функция недоступна во время движения</string>
+    <string name="car_ui_scrollbar_page_down_button">Прокрутить вниз</string>
+    <string name="car_ui_scrollbar_page_up_button">Прокрутить вверх</string>
+    <string name="car_ui_scrolling_limited_message">Прокрутка ограничена во время движения</string>
+    <string name="car_ui_toolbar_default_search_hint">Поиск…</string>
+    <string name="car_ui_toolbar_menu_item_overflow_title">Другие действия</string>
+    <string name="car_ui_toolbar_menu_item_search_title">Поиск</string>
+    <string name="car_ui_toolbar_menu_item_settings_title">Настройки</string>
+    <string name="car_ui_toolbar_nav_icon_content_description">Назад</string>
+    <string name="copy">Копировать</string>
+    <string name="expand_button_title">Дополнительно</string>
+    <string name="not_set">Не задано</string>
+    <string name="preference_copied">«%1$s» скопировано в буфер обмена.</string>
+    <string name="search_menu_title">Поиск</string>
+    <string name="v7_preference_off">ВЫКЛ.</string>
+    <string name="v7_preference_on">ВКЛ.</string>
+</resources>

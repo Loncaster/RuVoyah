@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Синхронизация календаря</string>
+    <string name="manage_accounts">Управление учётными записями</string>
+    <string name="sync_error_calendar">Ошибка синхронизации календаря (%s)</string>
+    <string name="sync_error">Ошибка при выполнении: %s</string>
+    <string name="sync_error_http_dav">Ошибка сервера при выполнении: %s</string>
+    <string name="sync_error_local_storage">Ошибка базы данных при выполнении: %s</string>
+    <string name="sync_error_unauthorized">Неверное имя пользователя или пароль</string>
+</resources>

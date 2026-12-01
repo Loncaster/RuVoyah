@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Обновление приборной панели</string>
+    <string name="usb_mount">Подключите USB-накопитель перед обновлением</string>
+    <string name="usb_mount_success">USB-накопитель подключён</string>
+    <string name="usb_mount_fail">Не удалось подключить USB-накопитель</string>
+    <string name="usb_upload_start">Приборная панель готова. Обновление</string>
+    <string name="usb_upload_fail">Приборная панель не может принять файл обновления</string>
+    <string name="usb_upload_success">Обновление завершено</string>
+    <string name="sign_name_invalid">Недействительная подпись</string>
+    <string name="mcu_upload_fail">Не удалось обновить MCU</string>
+    <string name="soc_upload_fail">Не удалось обновить SoC</string>
+    <string name="get_uploadpackage_fail">Не удалось получить пакет обновления</string>
+    <string name="storage_not_enough">Недостаточно места</string>
+    <string name="uploadpackage_version_invalid">Недопустимая версия пакета обновления</string>
+    <string name="uploadpackage_invalid">Недействительный пакет обновления</string>
+    <string name="need_urgent_update">Необходимо аварийное обновление через OBD или LVDS</string>
+    <string name="usb_upload_progress">Обновлено:</string>
+    <string name="start_upload">Начать обновление</string>
+    <string name="stop_upload">Остановить обновление</string>
+    <string name="cancle_upload">Отмена</string>
+    <string name="usb_path_error">Недопустимый путь</string>
+    <string name="upload_complete_button">Готово</string>
+    <string name="all_upload_success">Обновление завершено</string>
+    <string name="lvds_connect">Подключение к приборной панели…</string>
+    <string name="lvds_connect_success">Приборная панель подключена</string>
+    <string name="lvds_connect_fail">Не удалось подключиться к приборной панели</string>
+    <string name="lvds_upload_start">Начать обновление</string>
+    <string name="lvds_upload_fail">Обновление не выполнено. Выключите и включите питание, затем повторите</string>
+    <string name="lvds_upload_success">Передача файла завершена</string>
+    <string name="lvds_upload_progress">Обновлено:</string>
+    <string name="sock_monitor">Ожидание подключения…</string>
+    <string name="start_transfer">Начать передачу</string>
+    <string name="cancel_transfer">Отменить передачу</string>
+    <string name="log_upload_start">Загрузка журналов…</string>
+    <string name="log_upload_fail">Не удалось загрузить журналы</string>
+    <string name="log_upload_success">Загрузка завершена</string>
+    <string name="log_upload_progress">Загружено:</string>
+</resources>

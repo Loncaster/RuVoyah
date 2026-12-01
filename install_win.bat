@@ -14,38 +14,23 @@ if not exist "adb.exe" (
     exit /b 1
 )
 
-if not exist "overlay apk\ru.voyah.overlay.vehiclesetting.apk" (
-    echo Не найден файл "ru.voyah.overlay.vehiclesetting.apk" в папке "overlay apk"!
+if not exist "overlay-packages.txt" (
+    echo Не найден список пакетов overlay-packages.txt!
     pause
     exit /b 1
 )
-if not exist "overlay apk\ru.voyah.overlay.vehicle.apk" (
-    echo Не найден файл "ru.voyah.overlay.vehicle.apk" в папке "overlay apk"!
-    pause
-    exit /b 1
+set "HAS_PACKAGES="
+for /f "usebackq delims=" %%P in ("overlay-packages.txt") do (
+    set "HAS_PACKAGES=1"
+    if not exist "overlay apk\%%P.apk" (
+        echo Не найден файл "%%P.apk" в папке "overlay apk"!
+        pause
+        exit /b 1
+    )
 )
-if not exist "overlay apk\ru.voyah.overlay.setting.apk" (
-    echo Не найден файл "ru.voyah.overlay.setting.apk" в папке "overlay apk"!
-    pause
-    exit /b 1
-)
-if not exist "overlay apk\ru.voyah.overlay.launcher.apk" (
-    echo Не найден файл "ru.voyah.overlay.launcher.apk" в папке "overlay apk"!
-    pause
-    exit /b 1
-)
-if not exist "overlay apk\ru.voyah.overlay.dvr.apk" (
-    echo Не найден файл "ru.voyah.overlay.dvr.apk" в папке "overlay apk"!
-    pause
-    exit /b 1
-)
-if not exist "overlay apk\ru.voyah.overlay.bluetoothphone.apk" (
-    echo Не найден файл "ru.voyah.overlay.bluetoothphone.apk" в папке "overlay apk"!
-    pause
-    exit /b 1
-)
-if not exist "overlay apk\ru.voyah.overlay.hiboard.apk" (
-    echo Не найден файл "ru.voyah.overlay.hiboard.apk" в папке "overlay apk"!
+
+if not defined HAS_PACKAGES (
+    echo Список overlays пуст!
     pause
     exit /b 1
 )
@@ -88,36 +73,16 @@ adb remount
 timeout /t 3 > nul
 
 echo Копирование overlays...
-adb push "overlay apk\ru.voyah.overlay.vehiclesetting.apk" "/system/product/overlay/ru.voyah.overlay.vehiclesetting.apk"
-adb push "overlay apk\ru.voyah.overlay.vehicle.apk" "/system/product/overlay/ru.voyah.overlay.vehicle.apk"
-adb push "overlay apk\ru.voyah.overlay.setting.apk" "/system/product/overlay/ru.voyah.overlay.setting.apk"
-adb push "overlay apk\ru.voyah.overlay.launcher.apk" "/system/product/overlay/ru.voyah.overlay.launcher.apk"
-adb push "overlay apk\ru.voyah.overlay.dvr.apk" "/system/product/overlay/ru.voyah.overlay.dvr.apk"
-adb push "overlay apk\ru.voyah.overlay.bluetoothphone.apk" "/system/product/overlay/ru.voyah.overlay.bluetoothphone.apk"
-adb push "overlay apk\ru.voyah.overlay.hiboard.apk" "/system/product/overlay/ru.voyah.overlay.hiboard.apk"
+for /f "usebackq delims=" %%P in ("overlay-packages.txt") do (
+    adb push "overlay apk\%%P.apk" "/system/product/overlay/%%P.apk"
+)
 timeout /t 2 > nul
 
 echo Установка прав для overlays...
-adb shell chown root:root /system/product/overlay/ru.voyah.overlay.vehiclesetting.apk
-adb shell chmod 644 /system/product/overlay/ru.voyah.overlay.vehiclesetting.apk
-
-adb shell chown root:root /system/product/overlay/ru.voyah.overlay.vehicle.apk
-adb shell chmod 644 /system/product/overlay/ru.voyah.overlay.vehicle.apk
-
-adb shell chown root:root /system/product/overlay/ru.voyah.overlay.setting.apk
-adb shell chmod 644 /system/product/overlay/ru.voyah.overlay.setting.apk
-
-adb shell chown root:root /system/product/overlay/ru.voyah.overlay.launcher.apk
-adb shell chmod 644 /system/product/overlay/ru.voyah.overlay.launcher.apk
-
-adb shell chown root:root /system/product/overlay/ru.voyah.overlay.dvr.apk
-adb shell chmod 644 /system/product/overlay/ru.voyah.overlay.dvr.apk
-
-adb shell chown root:root /system/product/overlay/ru.voyah.overlay.bluetoothphone.apk
-adb shell chmod 644 /system/product/overlay/ru.voyah.overlay.bluetoothphone.apk
-
-adb shell chown root:root /system/product/overlay/ru.voyah.overlay.hiboard.apk
-adb shell chmod 644 /system/product/overlay/ru.voyah.overlay.hiboard.apk
+for /f "usebackq delims=" %%P in ("overlay-packages.txt") do (
+    adb shell chown root:root /system/product/overlay/%%P.apk
+    adb shell chmod 644 /system/product/overlay/%%P.apk
+)
 
 echo Очистка кэша шрифтов...
 adb shell rm -rf /data/system/font_cache
@@ -139,13 +104,9 @@ timeout /t 3 > nul
 adb wait-for-device
 
 echo Включение overlays...
-adb shell cmd overlay enable --user 0 ru.voyah.overlay.vehiclesetting
-adb shell cmd overlay enable --user 0 ru.voyah.overlay.vehicle
-adb shell cmd overlay enable --user 0 ru.voyah.overlay.setting
-adb shell cmd overlay enable --user 0 ru.voyah.overlay.launcher
-adb shell cmd overlay enable --user 0 ru.voyah.overlay.dvr
-adb shell cmd overlay enable --user 0 ru.voyah.overlay.bluetoothphone
-adb shell cmd overlay enable --user 0 ru.voyah.overlay.hiboard
+for /f "usebackq delims=" %%P in ("overlay-packages.txt") do (
+    adb shell cmd overlay enable --user 0 %%P
+)
 timeout /t 2 > nul
 
 echo Принудительное обновление UI ресурсов

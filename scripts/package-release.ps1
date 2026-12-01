@@ -19,14 +19,11 @@ $packageRoot = Join-Path $OutputRoot $packageName
 $overlayRoot = Join-Path $packageRoot "overlay apk"
 $archivePath = Join-Path $OutputRoot ($packageName + ".zip")
 
+. (Join-Path $PSScriptRoot "translation-tools.ps1")
 $apkFiles = @(
-    "source code\ruvoyahoverlaybluetoothphone\app\build\outputs\apk\debug\ru.voyah.overlay.bluetoothphone.apk",
-    "source code\ruvoyahoverlaydvr\app\build\outputs\apk\debug\ru.voyah.overlay.dvr.apk",
-    "source code\ruvoyahoverlayhiboard\app\build\outputs\apk\debug\ru.voyah.overlay.hiboard.apk",
-    "source code\ruvoyahoverlaylauncher\app\build\outputs\apk\debug\ru.voyah.overlay.launcher.apk",
-    "source code\ruvoyahoverlaysetting\app\build\outputs\apk\debug\ru.voyah.overlay.setting.apk",
-    "source code\ruvoyahoverlayvehicle\app\build\outputs\apk\debug\ru.voyah.overlay.vehicle.apk",
-    "source code\ruvoyahoverlayvehiclesetting\app\build\outputs\apk\debug\ru.voyah.overlay.vehiclesetting.apk"
+    foreach ($app in (Get-TranslationApps)) {
+        (Get-OverlayBuildContext -RepoRoot $repoRoot -App $app).ApkPath
+    }
 )
 
 $rootFiles = @(
@@ -40,7 +37,9 @@ $rootFiles = @(
     "uninstall_mac.sh",
     "disable-verity_win.bat",
     "disable-verity_mac.sh",
-    "license.txt"
+    "license.txt",
+    "overlay-packages.txt",
+    "docs/firmware-7.3.1-audit.md"
 )
 
 if (Test-Path $packageRoot) {
@@ -58,8 +57,7 @@ foreach ($file in $rootFiles) {
     Copy-Item -LiteralPath (Join-Path $repoRoot $file) -Destination $packageRoot -Force
 }
 
-foreach ($relativeApk in $apkFiles) {
-    $apkPath = Join-Path $repoRoot $relativeApk
+foreach ($apkPath in $apkFiles) {
     if (-not (Test-Path $apkPath)) {
         throw "Missing built APK: $apkPath"
     }
@@ -70,6 +68,9 @@ foreach ($relativeApk in $apkFiles) {
 $readmeText = @"
 RuVoyah package: $Channel
 Version: $Version
+
+Coverage is partial. Read firmware-7.3.1-audit.md before installation.
+A successful build does not verify overlay activation or layout on a vehicle.
 
 1. Connect the vehicle over adb.
 2. Run install_win.bat on Windows or install_mac.sh on macOS.

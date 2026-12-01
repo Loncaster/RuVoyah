@@ -1,0 +1,18 @@
+{
+  "cloud_desk_network_error": "qgmedia",
+  "cloud_desk_option_not_supported": "qgmedia",
+  "abc_menu_delete_shortcut_label": "setting",
+  "bluetooth": "setting",
+  "qgmaterial_sky_curtain_automatic": "setting",
+  "qgmaterial_sky_curtain_close": "setting",
+  "qgmaterial_sky_curtain_manual": "setting",
+  "qgmaterial_sky_curtain_title": "setting",
+  "qgmaterial_sky_curtain_transparency": "setting",
+  "dialogCancel": "launcher",
+  "dialogEnsure": "launcher",
+  "kw_account_first_login": "launcher",
+  "kw_collected_cancel": "launcher",
+  "kw_collected_success": "launcher",
+  "xmly_subscribe_cancel": "launcher",
+  "xmly_subscribe_success": "launcher"
+}

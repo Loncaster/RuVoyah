@@ -27,3 +27,8 @@ AGENTS.md
 source code/*/app/src/main/res/values/strings.xml
 source code/*/app/src/main/res/values-en/strings.xml
 source code/*/app/src/main/res/values-zh/strings.xml
+source code/*/app/src/main/res/values-zh-rCN/strings.xml
+
+# Python developer-tool caches
+**/__pycache__/
+*.pyc
